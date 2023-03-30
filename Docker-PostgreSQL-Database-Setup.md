@@ -49,9 +49,9 @@ To connect to the database using TablePlus, follow these steps after starting th
 You should now be connected to the PostgreSQL database and able to view and manage the database tables and data.
 
 
-## 4. Stop the container
+## 4. Stop the container and connection to database
 
-To stop the Docker container, run the following command in the terminal:
+To stop the Docker container and end your database connection, run the following command in the terminal:
 
 ```
 docker-compose down
