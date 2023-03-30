@@ -10,7 +10,7 @@ This guide will walk you through the steps to set up and start the PostgreSQL da
 - TablesPlus - [Download](https://tableplus.com/download)
 
 
-## 1. Start the Docker containers
+## 1. Start the Docker container
 
 Navigate to the root directory of your Django project in the terminal, and run the following command to start the Docker container:
 
@@ -51,13 +51,13 @@ You should now be connected to the PostgreSQL database and able to view and mana
 
 ## 4. Stop the container
 
-To stop the Docker containers, run the following command in the terminal:
+To stop the Docker container, run the following command in the terminal:
 
 ```
 docker-compose down
 ```
 
-This command will stop and remove the containers defined in the `docker-compose.yml` file.
+This command will stop and remove the container defined in the `docker-compose.yml` file.
 
 That should be everything you need to start and end the docker container for our Django database! As time goes on and we create data models, the tables will be populated within our PostgreSQL database and viewable on TablesPlus. Any other questions feel free to message me.
 
