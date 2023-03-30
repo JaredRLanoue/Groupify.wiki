@@ -12,7 +12,7 @@ This guide will walk you through the steps to set up and start the PostgreSQL da
 
 ## 1. Start the Docker containers
 
-Navigate to the root directory of your Django project in the terminal, and run the following command to start the Docker containers:
+Navigate to the root directory of your Django project in the terminal, and run the following command to start the Docker container:
 
 ```
 docker-compose up -d
@@ -23,7 +23,7 @@ This command will start the PostgreSQL container in the `docker-compose.yml` fil
 
 ## 2. Verify the container status
 
-Run the following command to verify that the containers are running:
+Run the following command to verify that the container is running:
 
 ```
 docker ps
@@ -49,7 +49,7 @@ To connect to the database using TablePlus, follow these steps after starting th
 You should now be connected to the PostgreSQL database and able to view and manage the database tables and data.
 
 
-## 4. Stop the containers
+## 4. Stop the container
 
 To stop the Docker containers, run the following command in the terminal:
 
