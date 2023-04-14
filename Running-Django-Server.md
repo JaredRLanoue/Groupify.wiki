@@ -5,7 +5,7 @@ This guide uses Windows command prompt.
 
 ## 1. Setup the PostgreSQL Database
 
-First you will want to set up the database for our application. To do this follow the instructions given in the wiki [here].(https://github.com/JaredRLanoue/Groupify/wiki/Docker-PostgreSQL-Database-Setup)
+First you will want to set up the database for our application. To do this follow the instructions given in the wiki [here](https://github.com/JaredRLanoue/Groupify/wiki/Docker-PostgreSQL-Database-Setup).
 
 ## 2. Clone the Groupify Repository
 
